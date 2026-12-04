@@ -1,6 +1,6 @@
 # 1. Parsing and standardization methodology
 
-<!-- Drafted with the help of an AI assistant (Claude, Anthropic), disclosed per course rules. -->
+% Drafted with the help of an AI assistant (Claude, Anthropic), disclosed per course rules.
 
 Milestone 2 turns the M1 corpus (`.tex` and `.bib` of every version of every paper, plus the `.bbl` files recovered afterwards, see below) into three tables: `elements`, `hierarchy` and `bibtex` {cite}`hcmus-statement-m2`. Implementation lives in [CodeRepo](https://github.com/hcmus-arxiv-nhom1/CodeRepo) under `src/parser/`; the runner and its stage interfaces are specified in `specs/0005-m2-runner.md`.
 

@@ -1,6 +1,6 @@
 # 4. Dataset release
 
-<!-- Drafted with the help of OpenAI Codex, disclosed per course rules. -->
+% Drafted with the help of OpenAI Codex, disclosed per course rules.
 
 Each assigned range is distributed as a separate Hugging Face dataset with six Parquet tables.
 

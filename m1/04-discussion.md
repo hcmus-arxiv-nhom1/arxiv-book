@@ -1,6 +1,6 @@
 # 5. Discussion and limitations
 
-<!-- Drafted with assistance from OpenAI Codex, disclosed per course rules. -->
+% Drafted with assistance from OpenAI Codex, disclosed per course rules.
 
 ## 5.1. Results and interpretation
 

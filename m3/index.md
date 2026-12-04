@@ -1,6 +1,6 @@
 # Milestone 3 — Citation Matching
 
-<!-- Drafted with the help of OpenAI Codex, disclosed per course rules. -->
+% Drafted with the help of OpenAI Codex, disclosed per course rules.
 
 Milestone 3 matches each standardized BibTeX citation from [Milestone 2](../m2/index.md) to candidate references collected in [Milestone 1](../m1/index.md). A classical ranker returns up to five arXiv IDs per citation and can abstain when no candidate meets the matching threshold.
 
