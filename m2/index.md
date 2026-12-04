@@ -1,6 +1,6 @@
 # Milestone 2 — Hierarchical Parsing and Standardization
 
-<!-- Drafted with the help of an AI assistant (Claude, Anthropic), disclosed per course rules. -->
+% Drafted with the help of an AI assistant (Claude, Anthropic), disclosed per course rules.
 
 Milestone 2 reads the corpus of Milestone 1 and turns every version of every publication into a hierarchy of sections, sentences, formulas and figures, with its references converted to BibTeX and the duplicates across versions merged. The result is three tables, `elements`, `hierarchy` and `bibtex`, written as Parquet shards; they are the input of Milestone 3 {cite}`hcmus-statement-m2`.
 

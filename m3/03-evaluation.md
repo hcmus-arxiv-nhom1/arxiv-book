@@ -1,6 +1,6 @@
 # 3. Evaluation
 
-<!-- Drafted with the help of OpenAI Codex, disclosed per course rules. -->
+% Drafted with the help of OpenAI Codex, disclosed per course rules.
 
 ## Metrics
 
