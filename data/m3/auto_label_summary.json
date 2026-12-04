@@ -1,0 +1,40 @@
+{
+  "config": {
+    "high_title_char_sim": 0.9,
+    "high_title_max_year_diff": 3,
+    "high_title_min_author_overlap": 0.34,
+    "high_title_min_chars": 15,
+    "high_title_min_margin": 0.08,
+    "high_title_token_jaccard": 0.85,
+    "min_exact_title_chars": 15,
+    "min_exact_title_tokens": 3,
+    "very_high_title_min_chars": 25,
+    "very_high_title_min_margin": 0.1,
+    "very_high_title_min_tokens": 4,
+    "very_high_title_sim": 0.95
+  },
+  "eligible_non_manual": 15952,
+  "entries_labeled": 84386,
+  "entries_matched": 39180,
+  "manual_excluded": 20,
+  "match_rate": 0.4643,
+  "per_range": {
+    "dang": 500,
+    "hieu": 500,
+    "thien": 500,
+    "tien": 500
+  },
+  "remaining_pool": 19980,
+  "rule_counts": {
+    "exact_title": 23705,
+    "explicit_id": 14621,
+    "high_title_author": 848,
+    "no_match": 45206,
+    "very_high_title": 6
+  },
+  "seed": 20261117,
+  "selected_papers": 2000,
+  "selected_share_of_remaining": 0.1001,
+  "skipped_existing": 0,
+  "written_papers": 2000
+}

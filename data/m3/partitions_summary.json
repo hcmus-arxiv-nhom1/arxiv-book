@@ -1,0 +1,152 @@
+{
+  "entries_by_partition": {
+    "test": 346,
+    "train": 84696,
+    "valid": 308
+  },
+  "papers_by_partition": {
+    "test": 8,
+    "train": 2004,
+    "valid": 8
+  },
+  "papers_by_partition_and_method": {
+    "test_auto": 4,
+    "test_manual": 4,
+    "train_auto": 1992,
+    "train_manual": 12,
+    "valid_auto": 4,
+    "valid_manual": 4
+  },
+  "papers_by_partition_method_range": {
+    "test/auto/dang": 1,
+    "test/auto/hieu": 1,
+    "test/auto/thien": 1,
+    "test/auto/tien": 1,
+    "test/manual/dang": 1,
+    "test/manual/hieu": 1,
+    "test/manual/thien": 1,
+    "test/manual/tien": 1,
+    "train/auto/dang": 498,
+    "train/auto/hieu": 498,
+    "train/auto/thien": 498,
+    "train/auto/tien": 498,
+    "train/manual/dang": 3,
+    "train/manual/hieu": 3,
+    "train/manual/thien": 3,
+    "train/manual/tien": 3,
+    "valid/auto/dang": 1,
+    "valid/auto/hieu": 1,
+    "valid/auto/thien": 1,
+    "valid/auto/tien": 1,
+    "valid/manual/dang": 1,
+    "valid/manual/hieu": 1,
+    "valid/manual/thien": 1,
+    "valid/manual/tien": 1
+  },
+  "partitions_csv": "/content/drive/MyDrive/arxiv-nhom1/m3/partitions.csv",
+  "partitions_sha256": "0d5163b18856060f55af383941c66334e7d2aae0d2d8be6d67ff6ef83fe11058",
+  "seed": 20261116,
+  "test_papers": [
+    {
+      "arxiv_id": "2604.21847",
+      "method": "manual",
+      "n_entries": 36,
+      "range_owner": "dang"
+    },
+    {
+      "arxiv_id": "2604.24914",
+      "method": "auto",
+      "n_entries": 28,
+      "range_owner": "dang"
+    },
+    {
+      "arxiv_id": "2606.08041",
+      "method": "manual",
+      "n_entries": 60,
+      "range_owner": "hieu"
+    },
+    {
+      "arxiv_id": "2606.10400",
+      "method": "auto",
+      "n_entries": 57,
+      "range_owner": "hieu"
+    },
+    {
+      "arxiv_id": "2606.30117",
+      "method": "manual",
+      "n_entries": 26,
+      "range_owner": "tien"
+    },
+    {
+      "arxiv_id": "2606.30528",
+      "method": "auto",
+      "n_entries": 66,
+      "range_owner": "tien"
+    },
+    {
+      "arxiv_id": "2606.31194",
+      "method": "manual",
+      "n_entries": 61,
+      "range_owner": "thien"
+    },
+    {
+      "arxiv_id": "2607.02569",
+      "method": "auto",
+      "n_entries": 12,
+      "range_owner": "thien"
+    }
+  ],
+  "test_per_range": 1,
+  "total_papers": 2020,
+  "valid_papers": [
+    {
+      "arxiv_id": "2604.23950",
+      "method": "auto",
+      "n_entries": 46,
+      "range_owner": "dang"
+    },
+    {
+      "arxiv_id": "2604.24580",
+      "method": "manual",
+      "n_entries": 28,
+      "range_owner": "dang"
+    },
+    {
+      "arxiv_id": "2606.08418",
+      "method": "auto",
+      "n_entries": 26,
+      "range_owner": "hieu"
+    },
+    {
+      "arxiv_id": "2606.08719",
+      "method": "manual",
+      "n_entries": 38,
+      "range_owner": "hieu"
+    },
+    {
+      "arxiv_id": "2606.26982",
+      "method": "auto",
+      "n_entries": 27,
+      "range_owner": "tien"
+    },
+    {
+      "arxiv_id": "2606.27415",
+      "method": "manual",
+      "n_entries": 70,
+      "range_owner": "tien"
+    },
+    {
+      "arxiv_id": "2606.31120",
+      "method": "auto",
+      "n_entries": 39,
+      "range_owner": "thien"
+    },
+    {
+      "arxiv_id": "2607.00159",
+      "method": "manual",
+      "n_entries": 34,
+      "range_owner": "thien"
+    }
+  ],
+  "valid_per_range": 1
+}

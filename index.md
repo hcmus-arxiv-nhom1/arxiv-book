@@ -36,8 +36,9 @@ Project report for the course Introduction to Data Science (University of Scienc
 - **Section 3 — Milestone 3: Citation Matching**
   - [Overview](m3/index.md)
   - [Methodology](m3/01-methodology.md)
-  - [Evaluation](m3/02-evaluation.md)
-  - [Dataset release](m3/03-dataset-release.md)
+  - [Labels and training data](m3/02-labels-and-data.ipynb)
+  - [Evaluation](m3/03-evaluation.md)
+  - [Dataset release](m3/04-dataset-release.md)
 
 Last updated: 2026-11-27.
 
