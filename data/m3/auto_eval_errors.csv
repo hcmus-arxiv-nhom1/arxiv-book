@@ -1,0 +1,25 @@
+arxiv_id,citation_key,truth,predicted,rule,entry_title
+2604.21847,GalanisSV16,1203.2226,,no_match,Inapproximability of the Partition Function for the Antiferromagnetic Ising and Hard-Core Models
+2604.21847,Oppenheim18,1803.01320,,no_match,Local Spectral Expansion Approach to High Dimensional Expanders Part I: Descent of Spectral Gaps
+2604.25225,10.1093/oso/9780198788416.001.0001,1303.2849,,no_match,Bell Nonlocality
+2604.25225,dupuisEntropyAccumulation2020,1607.01796,,no_match,Entropy Accumulation
+2604.25225,zhaoDeviceindependentVerificationEinstein2023,1909.13432,,no_match,Device-Independent Verification of Einstein–Podolsky–Rosen Steering
+2606.06855,Warnke_2016,1212.5796,,no_match,On the Method of Typical Bounded Differences
+2606.08041,feng2021deca,,2012.04012,exact_title,Learning an animatable detailed 3D face model from in-the-wild images
+2606.27415,9769893,,2112.00705,exact_title,"Wafer-Scale Characterization of a Superconductor Integrated Circuit Fabrication Process, Using a Cryogenic Wafer Prober"
+2606.30214,Bittencourt2022,,2205.05716,exact_title,Domain wall damped harmonic oscillations induced by curvature gradients in elliptical magnetic nanowires
+2606.30214,Brekke2024,2405.15823,,no_match,and Transport Properties of Unconventional $p-$Wave Magnets
+2606.30214,Chakraborty2024,2402.00151,,no_match,"L. S̆mejkal, and J. Sinova"
+2606.30214,Duan2025,2410.06071,,no_match,"Igor Z̆utić, and T. Zhou"
+2606.30214,Gomonay2024,2403.10218,,no_match,L. $\rm{\check{S}}$mejkal
+2606.30214,Hernandez2024,2310.06499,,no_match,"J. Z̆elezný, and A. Manchon"
+2606.30214,Jungwirth2025,2411.00717,,no_match,L. Šmejkal
+2606.30214,Kravchuk2018,1706.05653,,no_match,U. Rö${\ss}$ler
+2606.30214,Li2026Floquet,2507.22884,,no_match,and Spin Generation in Antiferromagnets
+2606.30214,Okuma2017,1702.02575,,no_match,"Various Spin Vortices and Dirac magnons in Noncollinear Antiferromagnets, Phys. Rev. Lett. 119, 107205"
+2606.30214,Smejkal1,2204.10844,,no_match,"L. $\rm{\check{S}}$mejkal, J. Sinova, and T. Jungwirth, Emerging Research Landscape of Altermagnetism, Phys. Rev. X 12, 040501"
+2606.30214,Smejkal2,2211.13806,,no_match,"L. $\rm{\check{S}}$mejkal, A. Marmodoro, K. Ahn, R. Gonzalez-Hernandez, I. Turek, S. Mankovsky, H. Ebert, S. W. D'Souza, O. $\rm{\check{S}}$ipr, J. Sinova, and T. Jungwirth, Chiral Magnons in Altermagnetic $\rm{RuO_2}$, Phys. Rev. Lett. 131, 256703"
+2606.31194,Muller2020,2009.00861,,no_match,The Solar Orbiter mission. Science overview
+2606.31194,Pötzi_2021,2111.03176,,no_match,"Instruments, Data Processing and Data Products"
+2607.00773,liu2025parallelize,2111.04044,,no_match,Parallelize single-site dynamics up to dobrushin criterion
+2607.01719,LinZhouFang25,,2602.09503,explicit_id,Structure-aware imitation dynamics on higher-order networks

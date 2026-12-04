@@ -1,0 +1,9 @@
+signal,label,count,missing,mean,q25,median,q75
+title_sim,no,2400183,0,0.3035,0.2361,0.2963,0.3609
+title_sim,yes,39409,0,0.9949,1.0,1.0,1.0
+author_overlap,no,2400183,0,0.0231,0.0,0.0,0.0
+author_overlap,yes,39409,0,0.914,1.0,1.0,1.0
+year_diff,no,2379507,20676,7.2959,1.0,4.0,9.0
+year_diff,yes,39136,273,0.4775,0.0,0.0,1.0
+id_in_entry,no,2400183,0,0.0,0.0,0.0,0.0
+id_in_entry,yes,39409,0,0.3625,0.0,0.0,1.0

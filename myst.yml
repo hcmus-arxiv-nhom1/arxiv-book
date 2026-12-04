@@ -34,8 +34,9 @@ project:
       children:
         - file: m3/index.md
         - file: m3/01-methodology.md
-        - file: m3/02-evaluation.md
-        - file: m3/03-dataset-release.md
+        - file: m3/02-labels-and-data.ipynb
+        - file: m3/03-evaluation.md
+        - file: m3/04-dataset-release.md
 site:
   template: book-theme
   options:
